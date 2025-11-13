@@ -1,0 +1,7 @@
+aiogram==3.13.1
+sqlalchemy==2.0.35
+aiosqlite==0.20.0
+python-dotenv==1.0.1
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-cov==5.0.0

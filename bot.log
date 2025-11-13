@@ -1,0 +1,36 @@
+2025-11-06 18:27:05,083 - bot.utils.logger - INFO - Database initialized successfully
+2025-11-06 18:27:05,305 - bot.utils.logger - INFO - Bot started successfully
+2025-11-06 18:27:05,305 - aiogram.dispatcher - INFO - Start polling
+2025-11-06 18:27:05,454 - aiogram.dispatcher - INFO - Run polling for bot @Testask_lyce_bot id=8485028399 - 'Test task'
+2025-11-06 18:27:05,753 - aiogram.event - INFO - Update id=39264440 is handled. Duration 250 ms by bot id=8485028399
+2025-11-06 18:30:38,352 - aiogram.dispatcher - INFO - Polling stopped
+2025-11-06 18:30:38,615 - bot.utils.logger - INFO - Bot stopped
+2025-11-06 18:30:38,615 - aiogram.dispatcher - INFO - Polling stopped for bot @Testask_lyce_bot id=8485028399 - 'Test task'
+2025-11-06 18:30:38,618 - bot.utils.logger - INFO - Bot stopped by user
+2025-11-14 00:12:10,138 - bot.utils.logger - INFO - Database initialized successfully
+2025-11-14 00:12:10,389 - bot.utils.logger - INFO - Bot started successfully
+2025-11-14 00:12:10,391 - aiogram.dispatcher - INFO - Start polling
+2025-11-14 00:12:10,582 - aiogram.dispatcher - INFO - Run polling for bot @Testask_lyce_bot id=8485028399 - 'Test task'
+2025-11-14 00:12:26,687 - bot.utils.logger - INFO - User 801378300 started adding a card
+2025-11-14 00:12:26,813 - aiogram.event - INFO - Update id=39264441 is handled. Duration 125 ms by bot id=8485028399
+2025-11-14 00:12:33,714 - aiogram.event - INFO - Update id=39264442 is handled. Duration 63 ms by bot id=8485028399
+2025-11-14 00:12:37,258 - aiogram.event - INFO - Update id=39264443 is handled. Duration 78 ms by bot id=8485028399
+2025-11-14 00:12:42,179 - aiogram.event - INFO - Update id=39264444 is handled. Duration 61 ms by bot id=8485028399
+2025-11-14 00:12:45,664 - aiogram.event - INFO - Update id=39264445 is handled. Duration 63 ms by bot id=8485028399
+2025-11-14 00:12:47,006 - bot.utils.logger - INFO - Card added: 4 by user 801378300
+2025-11-14 00:12:47,006 - bot.utils.logger - INFO - User 801378300 created card 4 without photo
+2025-11-14 00:12:47,067 - aiogram.event - INFO - Update id=39264446 is handled. Duration 108 ms by bot id=8485028399
+2025-11-14 00:12:48,664 - bot.utils.logger - INFO - Admin 801378300 opened admin menu
+2025-11-14 00:12:48,718 - aiogram.event - INFO - Update id=39264447 is handled. Duration 63 ms by bot id=8485028399
+2025-11-14 00:12:51,009 - bot.utils.logger - INFO - Admin 801378300 started moderation
+2025-11-14 00:12:51,009 - aiogram.event - INFO - Update id=39264448 is handled. Duration 78 ms by bot id=8485028399
+2025-11-14 00:12:54,000 - bot.utils.logger - INFO - Card 4 status updated to rejected
+2025-11-14 00:12:54,000 - bot.utils.logger - INFO - Admin 801378300 rejected card 4
+2025-11-14 00:12:54,463 - aiogram.event - INFO - Update id=39264449 is handled. Duration 500 ms by bot id=8485028399
+2025-11-14 00:12:59,593 - bot.utils.logger - INFO - Admin 801378300 viewed statistics
+2025-11-14 00:12:59,650 - aiogram.event - INFO - Update id=39264450 is handled. Duration 61 ms by bot id=8485028399
+2025-11-14 00:13:02,993 - aiogram.event - INFO - Update id=39264451 is handled. Duration 63 ms by bot id=8485028399
+2025-11-14 00:13:07,032 - aiogram.dispatcher - INFO - Polling stopped
+2025-11-14 00:13:07,287 - bot.utils.logger - INFO - Bot stopped
+2025-11-14 00:13:07,290 - aiogram.dispatcher - INFO - Polling stopped for bot @Testask_lyce_bot id=8485028399 - 'Test task'
+2025-11-14 00:13:07,294 - bot.utils.logger - INFO - Bot stopped by user
